@@ -1,0 +1,160 @@
+@import "tailwindcss";
+
+/* Main Navbar Layout */
+header nav {
+  height: 60px;
+  background-color: #1f2937; /* <-- THIS ADDS THE DARK GRAY BACKGROUND BACK */
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 0 24px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); /* Adds a subtle shadow under the navbar */
+
+
+}
+
+/* Group 1: Logo + Text Alignment */
+header nav .nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px; 
+  text-decoration: none;
+}
+
+header nav .nav-brand img {
+  height: 45px;
+  width: auto;
+}
+
+header nav .nav-brand #title {
+  color: aliceblue;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* Group 2: Center Navigation Links */
+header nav .nav-links {
+  display: flex;
+  gap: 32px; 
+}
+
+header nav .nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+header nav .nav-links a:hover {
+  color: #eab308; 
+}
+
+/* Group 3: Right Action Buttons Wrapper */
+header nav .nav-actions {
+  display: flex;
+  gap: 16px;
+}
+
+header nav button {
+  padding: 6px 16px;
+  color: #1e293b; 
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  transition: opacity 0.2s;
+}
+
+header nav button:hover {
+  opacity: 0.9;
+}
+
+/* Footer Layout Structure */
+footer div {
+  height: 50px;
+  background-color: #1f2937; /* <-- ADDS THE SAME BACKGROUND TO THE FOOTER */
+  color:white;
+  display: flex;
+  font-weight: 700;
+  font-size:60px;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+}
+
+
+#home-container{
+    border-radius:30px;
+    height:auto;
+    width:100%;
+    background-color:burlywood;
+}
+
+#home-container section h1{ 
+  text-align:center;
+  color:black;
+  font-size:50px;
+  font-weight: 500;
+}
+
+#home-container section p{
+  text-align: center;
+  color:black;
+  font-size: 25px;
+  margin-bottom:10px;
+  font-weight: 500;
+}
+
+#home-container section li
+{
+  text-align: justify;
+  margin-left: 50px;
+  padding-inline-end: 20px;
+  margin-bottom: 10px;
+  color:black;
+}
+
+
+#main-section h1{
+  
+  text-align: center;
+  color:black;
+  font-size: 50px;
+  font-weight: 500;
+  margin-top: 60px
+}
+
+#main-section p{
+  text-align: justify;
+  padding-inline-end: 30px;
+  margin-left: 25px;
+  margin-bottom: 15px;
+}
+
+
+article h2{
+    margin-top: 60px;
+    text-align:center;
+    font-size: 50px;
+    font-weight: 300;
+}
+
+article p{
+  margin-left:20px;
+  
+}
+
+article ol li
+{
+  list-style-type: decimal;
+  margin-left: 60px;
+  line-height: 25px;
+  padding-inline-end: 60px;
+}
+
+
+#last-para{
+  margin-top: 30px;
+  padding-inline-end: 60px;
+}

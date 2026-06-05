@@ -1,0 +1,61 @@
+.maincontainer{
+    min-height: calc(100vh - 150px);
+    width: 100%;
+    display: flex;
+    justify-content:center;
+    align-items: center; 
+}
+
+.formCard {
+    height: 600px;
+    width: 500px;
+    background-color: #0c1a12; /* Your box color */
+    border-radius: 12px;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+.formCard h2{
+    text-align: center;
+    color:#f0fdf4;
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.formCard p{
+    margin-bottom: 20px;
+}
+.formCard input{
+    margin-bottom: 20px;
+}
+
+.formCard button{
+    margin-top: 10px;
+    background-color:#84cc16;
+    width: 400px;
+    margin-left: 20px;
+    padding: 10px 0 10px 0;
+    border-radius: 15px;
+    color: #1a2e05;
+    font-size: larger;
+    font-weight: 500;
+}
+
+.formCard p{
+    margin-left: 25px;
+    font-size: larger;
+    color: #4ade80;
+    
+}
+
+.formCard input{
+    background-color: #14532d;
+    width: 400px;
+    margin-left: 20px;
+    padding-left: 20px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    border-radius: 10px ;
+    color: #bbf7d0;
+}
