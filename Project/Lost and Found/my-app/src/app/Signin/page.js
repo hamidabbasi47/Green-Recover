@@ -34,12 +34,14 @@ export default function SignIn() {
         setMessage("Sign in successful! Redirecting...");
         // Redirect to home page after successful login
         setTimeout(() => {
-          window.location.href = "/";
+          window.location.href = "/dashboard";
         }, 2000);
+
       } else {
         // Show error message from server
         setMessage(data.message);
       }
+      windows.location.href = "/dashboard";
 
     } catch (error) {
       setMessage("Something went wrong. Please try again.");

@@ -1,0 +1,103 @@
+/* Main container - full height, green background */
+.container {
+  min-height: calc(100vh - 110px);
+  background-color: #f0fdf4; /* very light green background */
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Welcome section at the top */
+.welcomeSection {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+/* Big welcome heading */
+.welcomeTitle {
+  font-size: 42px;
+  font-weight: 700;
+  color: #14532d; /* dark green */
+  margin-bottom: 8px;
+}
+
+/* User email shown under welcome */
+.welcomeEmail {
+  font-size: 18px;
+  color: #16a34a; /* medium green */
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+/* Subtitle text */
+.welcomeSubtitle {
+  font-size: 20px;
+  color: #4b5563; /* gray */
+}
+
+/* Container that holds both cards side by side */
+.cardsContainer {
+  display: flex;
+  gap: 40px; /* space between the two cards */
+  justify-content: center;
+  flex-wrap: wrap; /* stacks on smaller screens */
+}
+
+/* Individual card styling */
+.card {
+  background-color: white;
+  border: 2px solid #86efac; /* light green border */
+  border-radius: 20px;
+  padding: 40px 30px;
+  width: 300px;
+  text-align: center;
+  text-decoration: none; /* remove link underline */
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s; /* smooth hover effect */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Card lifts up when you hover over it */
+.card:hover {
+  transform: translateY(-6px); /* moves card up slightly */
+  box-shadow: 0 10px 30px rgba(34, 197, 94, 0.2); /* green shadow */
+}
+
+/* Big emoji icon on each card */
+.cardIcon {
+  font-size: 50px;
+}
+
+/* Card heading */
+.cardTitle {
+  font-size: 26px;
+  font-weight: 700;
+  color: #14532d; /* dark green */
+}
+
+/* Card description text */
+.cardDescription {
+  font-size: 15px;
+  color: #6b7280; /* gray */
+  line-height: 1.6;
+}
+
+/* Green button at the bottom of each card */
+.cardButton {
+  background-color: #16a34a; /* green */
+  color: white;
+  padding: 10px 24px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 8px;
+  transition: background-color 0.2s;
+}
+
+.card:hover .cardButton {
+  background-color: #15803d; /* darker green on hover */
+}
