@@ -41,7 +41,6 @@ export default function SignIn() {
         // Show error message from server
         setMessage(data.message);
       }
-      windows.location.href = "/dashboard";
 
     } catch (error) {
       setMessage("Something went wrong. Please try again.");

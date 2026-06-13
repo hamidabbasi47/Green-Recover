@@ -31,29 +31,22 @@ const router = useRouter();
 //checking the cookies. if the user is not logged in, we will redirect
 //them to the login page. if they are logged in, we will set their email
 //in the state so that we can display it on the dashboard
+// Added a new api for checking if user is logged in or not, this api will check the cookies and return the user's email if they are logged in
 useEffect(() => {
-    //We read cookies from browser to check if the user is logged in.
-    // we look for a cookie named "userEmail"
-    const cookies = document.cookie;
+  async function checkAuth() {
+    const res = await fetch("/api/check");
 
-//check if our token cookie exists
-//// document.cookie returns all cookies as a string like "token=xxx; 
-// other=yyy"    
-const tokenCookie= cookies.split("; "). // split into individual cookies
-                   find(row => row.startsWith("token="))//find our cookie
-                if (!tokenCookie){
-                    // No token found - user is not logged in
-                    // Redirect them back to signin page
-                    router.push("/Signin");  
-                return;
-                  }
-                
-                //Get the email from local storage
-                const email = localStorage.getItem("userEmail");
-                if (email) {
-                    setUserEmail(email);
-                }
-}, []) //empty dependency array means this effect runs only once 
+    if (!res.ok) {
+      router.push("/Signin");
+      return;
+    }
+
+    const data = await res.json();
+    setUserEmail(data.user.email);
+  }
+
+  checkAuth();
+}, []);//empty dependency array means this effect runs only once 
        //on page count
 
        return (
